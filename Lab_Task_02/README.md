@@ -34,6 +34,6 @@ Open this folder in Android Studio, let Gradle sync, and run the `app` configura
 
 ## Report
 
-[2023-SE-01_Lab_Task_02_Campus_Event_Card.docx](2023-SE-01_Lab_Task_02_Campus_Event_Card.docx)
+[2023-SE-38_Lab_Task_02_Campus_Event_Card.docx](2023-SE-38_Lab_Task_02_Campus_Event_Card.docx)
 
 > The source code in this folder was written to match the report and has not been run on a device by the author of this commit; open it in Android Studio and confirm that it builds before submitting.
